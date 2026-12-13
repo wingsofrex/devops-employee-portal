@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevOps Employee Portal</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
@@ -26,15 +28,30 @@
                 </tr>
             </thead>
 
-            <tbody id="employee-list"></tbody>
+            <tbody id="employeeTable"></tbody>
         </table>
 
         <h2>Add Employee</h2>
 
-        <input id="name" placeholder="Employee Name">
-        <input id="role" placeholder="Employee Role">
+        <form id="employeeForm">
 
-        <button onclick="addEmployee()">Add Employee</button>
+            <input
+                type="text"
+                id="name"
+                placeholder="Employee Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="role"
+                placeholder="Employee Role"
+                required
+            >
+
+            <button type="submit">Add Employee</button>
+
+        </form>
 
         <h3>Application Instance</h3>
 
@@ -42,7 +59,7 @@
 
     </div>
 
-    <script src="script.js"></script>
+    <script src="/script.js"></script>
 
 </body>
 </html>
